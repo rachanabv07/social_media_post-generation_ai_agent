@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.slide {
+  width: 1080px;
+  height: 1080px;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  width: 120px;
+}
+
+.content {
+  text-align: center;
+  padding: 100px;
+}
+
+h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+p {
+  font-size: 36px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
